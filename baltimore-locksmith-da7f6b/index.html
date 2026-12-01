@@ -119,10 +119,11 @@ var D=['sun','mon','tue','wed','thu','fri','sat'],now=new Date(),day=now.getDay(
 function days(s){s=s.toLowerCase().replace(/[–—]/g,'-');var out=[];s.split(/[,&]|\band\b/).forEach(function(p){var m=p.match(/(sun|mon|tue|wed|thu|fri|sat)[a-z]*\s*-\s*(sun|mon|tue|wed|thu|fri|sat)/);
 if(m){var a=D.indexOf(m[1]),b=D.indexOf(m[2]);for(var i=a;;i=(i+1)%7){out.push(i);if(i===b)break}}else{var k=p.match(/(sun|mon|tue|wed|thu|fri|sat)/);if(k)out.push(D.indexOf(k[1]))}});
 if(/daily|every day|7 days/.test(s))out=[0,1,2,3,4,5,6];return out}
-function tm(s){var m=s.match(/(\d{1,2})(?::(\d\d))?\s*(am|pm)/i);if(!m)return null;var h=+m[1]%12+(m[3].toLowerCase()==='pm'?12:0);return h*60+(+(m[2]||0))}
+function tm(s){if(/midnight/i.test(s))return 0;if(/noon/i.test(s))return 720;var m=s.match(/(\d{1,2})(?::(\d\d))?\s*(am|pm)/i);if(!m)return null;var h=+m[1]%12+(m[3].toLowerCase()==='pm'?12:0);return h*60+(+(m[2]||0))}
 var open=false,known=false;document.querySelectorAll('tr[data-days]').forEach(function(r){if(days(r.dataset.days).indexOf(day)<0)return;r.classList.add('today');known=true;
-var t=r.querySelector('td').textContent.split(/[–—-]/);var a=tm(t[0]||''),b=tm(t[1]||'');if(a!=null&&b!=null&&mins>=a&&mins<b)open=true});
+var x=r.querySelector('td').textContent;if(/24\s*h|24\/7|open 24|all day/i.test(x)){open=true;return}
+var t=x.split(/[–—-]/);var a=tm(t[0]||''),b=tm(t[1]||'');if(a!=null&&b!=null&&(b>a?(mins>=a&&mins<b):(mins>=a||mins<b)))open=true});
 var o=document.querySelector('[data-hours]');if(o&&known){o.textContent=open?'Open now':'Closed now';o.classList.toggle('is-open',open)}})();
 </script>
 </body></html>
-<!-- echo:3e469f1387c2 -->
+<!-- echo:e8a4d91e58e8 -->

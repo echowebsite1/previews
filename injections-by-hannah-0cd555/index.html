@@ -80,4 +80,4 @@ var x=r.querySelector('td').textContent;if(/24\s*h|24\/7|open 24|all day/i.test(
 var t=x.split(/[–—-]/);var a=tm(t[0]||''),b=tm(t[1]||'');if(a!=null&&b!=null&&(b>a?(mins>=a&&mins<b):(mins>=a||mins<b))){open=true;until=(t[1]||'').trim()}});
 document.querySelectorAll('[data-hours]').forEach(function(o){if(!known)return;if(!('dot' in o.dataset))o.textContent=open?(o.dataset.long&&until?'Open now · until '+until:'Open now'):'Closed now';o.classList.toggle('is-open',open)})})();
 </script></body></html>
-<!-- echo:a348f9651420 -->
+<!-- echo:5e33108dbbcd -->

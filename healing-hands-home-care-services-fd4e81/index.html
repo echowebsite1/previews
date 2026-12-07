@@ -95,15 +95,15 @@ footer{padding:34px 0 110px;color:var(--muted);font-size:14px;border-top:1px sol
 <header class="top" id="top"><a class="mark" href="#"><span>Healing Hands Home Care Services</span></a><nav><a href="#offer">Home Care Services</a><a href="#story">About</a><a href="#visit">Visit</a></nav>
 <a class="pill" href="tel:+18608903329">Call</a></header>
 <main>
-<section class="hero"><img class="hero-img" src="img/lib-clinic-0.jpg" alt="Sample photo for Healing Hands Home Care Services&#x27;s new site" width="1536" height="1024"><div class="wrap"><span class="eyebrow">Local business · Albany Avenue, Hartford, CT</span>
+<section class="hero"><img class="hero-img" src="img/lib-office-0.jpg" alt="Sample photo for Healing Hands Home Care Services&#x27;s new site" width="1536" height="1024"><div class="wrap"><span class="eyebrow">Local business · Albany Avenue, Hartford, CT</span>
 <h1>Support at Home. Every Day.</h1><p class="lede">Compassionate care when you need it most. We understand home is where the heart is.</p>
 <div class="ctas"><a class="btn solid" href="tel:+18608903329">Call (860) 890-3329</a><a class="btn line" href="https://www.google.com/maps/search/?api=1&amp;query=1409+Albany+Avenue%2C+Hartford%2C+CT%2C+06112" target="_blank" rel="noopener">Get directions</a><span class="open" data-hours></span></div></div></section>
 <section class="offer" id="offer"><div class="wrap"><div class="head reveal"><span class="idx">01</span><h2>Home Care Services</h2></div>
 <ol class="reveal"><li><span class="n">01</span><h3>Personal Care</h3><p>Assistance with daily activities to maintain comfort and dignity.</p></li><li><span class="n">02</span><h3>Companionship</h3><p>Friendly support for conversation, socialization, and engagement.</p></li><li><span class="n">03</span><h3>Meal Preparation</h3><p>Nutritious meals tailored to your dietary needs and preferences.</p></li><li><span class="n">04</span><h3>Light Housekeeping</h3><p>Help with essential chores to keep your space tidy and safe.</p></li></ol></div></section>
-<section class="story" id="story"><div class="wrap split"><figure class="reveal"><img class="" src="img/lib-clinic-1.jpg" alt="Sample photo for Healing Hands Home Care Services&#x27;s new site" width="1024" height="1024" loading="lazy"></figure>
+<section class="story" id="story"><div class="wrap split"><figure class="reveal"><img class="" src="img/lib-office-1.jpg" alt="Sample photo for Healing Hands Home Care Services&#x27;s new site" width="1024" height="1024" loading="lazy"></figure>
 <div class="reveal"><div class="head" style="margin-bottom:0"><span class="idx">02</span><h2>Your Home, Our Care</h2></div>
 <p class="body">Visit us to learn how we can support your loved ones at home. We’re here to help with care tailored to individual needs.</p></div></div></section>
-<section class="band"><img class="" src="img/lib-clinic-2.jpg" alt="Sample photo for Healing Hands Home Care Services&#x27;s new site" width="1024" height="1024" loading="lazy"><p class="reveal">Stop by to explore personalized care options.</p></section>
+<section class="band"><img class="" src="img/lib-office-2.jpg" alt="Sample photo for Healing Hands Home Care Services&#x27;s new site" width="1024" height="1024" loading="lazy"><p class="reveal">Stop by to explore personalized care options.</p></section>
 <section class="visit" id="visit"><div class="wrap split"><div class="reveal"><div class="head" style="margin-bottom:0"><span class="idx">03</span><h2>Come by</h2></div>
 <address>1409 Albany Avenue, Hartford, CT, 06112</address><a class="big" href="tel:+18608903329">(860) 890-3329</a><a class="small" href="mailto:bestpracticehomecare@gmail.com">bestpracticehomecare@gmail.com</a><div class="ctas"><a class="btn solid" href="https://www.google.com/maps/search/?api=1&amp;query=1409+Albany+Avenue%2C+Hartford%2C+CT%2C+06112" target="_blank" rel="noopener">Get directions</a>
 <a class="btn line" href="mailto:bestpracticehomecare@gmail.com">Send an email</a></div></div><a class="place" href="https://www.google.com/maps/search/?api=1&amp;query=1409+Albany+Avenue%2C+Hartford%2C+CT%2C+06112" target="_blank" rel="noopener" aria-label="Open Healing Hands Home Care Services in Google Maps"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.6"/></svg><span class="st">Albany Avenue</span><span class="tw">Hartford, CT</span><span class="go">Open in Google Maps →</span></a></div></section>
@@ -119,10 +119,11 @@ var D=['sun','mon','tue','wed','thu','fri','sat'],now=new Date(),day=now.getDay(
 function days(s){s=s.toLowerCase().replace(/[–—]/g,'-');var out=[];s.split(/[,&]|\band\b/).forEach(function(p){var m=p.match(/(sun|mon|tue|wed|thu|fri|sat)[a-z]*\s*-\s*(sun|mon|tue|wed|thu|fri|sat)/);
 if(m){var a=D.indexOf(m[1]),b=D.indexOf(m[2]);for(var i=a;;i=(i+1)%7){out.push(i);if(i===b)break}}else{var k=p.match(/(sun|mon|tue|wed|thu|fri|sat)/);if(k)out.push(D.indexOf(k[1]))}});
 if(/daily|every day|7 days/.test(s))out=[0,1,2,3,4,5,6];return out}
-function tm(s){var m=s.match(/(\d{1,2})(?::(\d\d))?\s*(am|pm)/i);if(!m)return null;var h=+m[1]%12+(m[3].toLowerCase()==='pm'?12:0);return h*60+(+(m[2]||0))}
+function tm(s){if(/midnight/i.test(s))return 0;if(/noon/i.test(s))return 720;var m=s.match(/(\d{1,2})(?::(\d\d))?\s*(am|pm)/i);if(!m)return null;var h=+m[1]%12+(m[3].toLowerCase()==='pm'?12:0);return h*60+(+(m[2]||0))}
 var open=false,known=false;document.querySelectorAll('tr[data-days]').forEach(function(r){if(days(r.dataset.days).indexOf(day)<0)return;r.classList.add('today');known=true;
-var t=r.querySelector('td').textContent.split(/[–—-]/);var a=tm(t[0]||''),b=tm(t[1]||'');if(a!=null&&b!=null&&mins>=a&&mins<b)open=true});
+var x=r.querySelector('td').textContent;if(/24\s*h|24\/7|open 24|all day/i.test(x)){open=true;return}
+var t=x.split(/[–—-]/);var a=tm(t[0]||''),b=tm(t[1]||'');if(a!=null&&b!=null&&(b>a?(mins>=a&&mins<b):(mins>=a||mins<b)))open=true});
 var o=document.querySelector('[data-hours]');if(o&&known){o.textContent=open?'Open now':'Closed now';o.classList.toggle('is-open',open)}})();
 </script>
 </body></html>
-<!-- echo:4519b2f5fc5b -->
+<!-- echo:cbe2c50580bc -->

@@ -63,10 +63,10 @@ footer{text-align:center;padding:30px 0 110px;opacity:.7;font-size:14px}
 <main><div class="wrap hero"><div><span class="eyebrow">Ice cream shop · Carrollton Boulevard, Carrollton, VA</span><h1>Scoops and smiles on <em>Carrollton Boulevard</em></h1><p class="lede">Indulge in creamy ice cream and cool treats. Perfect for warm days and sweet cravings.</p>
 <div class="ctas"><a class="btn solid" href="tel:+17577458040">Call (757) 745-8040</a><a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=15141+Carrollton+Boulevard%2C+Carrollton%2C+VA%2C+23314" target="_blank" rel="noopener">Get directions</a>
 </div></div>
-<div class="polas"><div class="pola"><img class="" src="img/lib-cafe-0.jpg" alt="Sample photo for Cone Slingers&#x27;s new site" width="1536" height="1024"></div><div class="pola"><img class="" src="img/lib-cafe-1.jpg" alt="Sample photo for Cone Slingers&#x27;s new site" width="1024" height="1024" loading="lazy"></div>
+<div class="polas"><div class="pola"><img class="" src="img/lib-icecream-0.jpg" alt="Sample photo for Cone Slingers&#x27;s new site" width="1536" height="1024"></div><div class="pola"><img class="" src="img/lib-icecream-1.jpg" alt="Sample photo for Cone Slingers&#x27;s new site" width="1024" height="1024" loading="lazy"></div>
 </div></div>
 <section id="menu"><div class="wrap"><div class="board reveal"><h2>Delicious Ice Cream</h2><ul><li><span class="t">Classic Flavors</span><span class="l">Chocolate, vanilla, strawberry and more to satisfy your taste.</span></li><li><span class="t">Toppings Galore</span><span class="l">Choose from sprinkles, nuts, or fresh fruit to enhance your scoop.</span></li><li><span class="t">Waffle Cones</span><span class="l">Crispy, fresh-made cones to hold your favorite flavors.</span></li><li><span class="t">Sundaes</span><span class="l">Decadent layers of ice cream topped with sauces and whipped cream.</span></li></ul></div></div></section>
-<section><div class="wrap story"><figure class="reveal"><img class="" src="img/lib-cafe-2.jpg" alt="Sample photo for Cone Slingers&#x27;s new site" width="1024" height="1024" loading="lazy"></figure><div class="reveal"><h2>Cool Treats Await</h2><p class="body">Stop by for a sweet escape from the heat. Discover your new favorite flavor today.</p>
+<section><div class="wrap story"><figure class="reveal"><img class="" src="img/lib-icecream-2.jpg" alt="Sample photo for Cone Slingers&#x27;s new site" width="1024" height="1024" loading="lazy"></figure><div class="reveal"><h2>Cool Treats Await</h2><p class="body">Stop by for a sweet escape from the heat. Discover your new favorite flavor today.</p>
 </div></div></section>
 <section class="visit" id="visit"><div class="wrap reveal"><h2>Swing by for a scoop of happiness</h2><address>15141 Carrollton Boulevard, Carrollton, VA, 23314</address>
 <a class="num" href="tel:+17577458040">(757) 745-8040</a><a class="mail" href="mailto:coneslingers@hotmail.com">coneslingers@hotmail.com</a>
@@ -82,9 +82,11 @@ var D=['sun','mon','tue','wed','thu','fri','sat'],now=new Date(),day=now.getDay(
 function days(s){s=s.toLowerCase().replace(/[–—]/g,'-');var out=[];s.split(/[,&]|\band\b/).forEach(function(p){var m=p.match(/(sun|mon|tue|wed|thu|fri|sat)[a-z]*\s*-\s*(sun|mon|tue|wed|thu|fri|sat)/);
 if(m){var a=D.indexOf(m[1]),b=D.indexOf(m[2]);for(var i=a;;i=(i+1)%7){out.push(i);if(i===b)break}}else{var k=p.match(/(sun|mon|tue|wed|thu|fri|sat)/);if(k)out.push(D.indexOf(k[1]))}});
 if(/daily|every day|7 days/.test(s))out=[0,1,2,3,4,5,6];return out}
-function tm(s){var m=s.match(/(\d{1,2})(?::(\d\d))?\s*(am|pm)/i);if(!m)return null;var h=+m[1]%12+(m[3].toLowerCase()==='pm'?12:0);return h*60+(+(m[2]||0))}
+function tm(s){if(/midnight/i.test(s))return 0;if(/noon/i.test(s))return 720;var m=s.match(/(\d{1,2})(?::(\d\d))?\s*(am|pm)/i);if(!m)return null;var h=+m[1]%12+(m[3].toLowerCase()==='pm'?12:0);return h*60+(+(m[2]||0))}
+// 2026-11-30: the 24-hour Baltimore Locksmith showed "Closed now" ("Open 24 hours" has no times); overnight hours too
 var open=false,known=false,until='';document.querySelectorAll('tr[data-days]').forEach(function(r){if(days(r.dataset.days).indexOf(day)<0)return;r.classList.add('today');known=true;
-var t=r.querySelector('td').textContent.split(/[–—-]/);var a=tm(t[0]||''),b=tm(t[1]||'');if(a!=null&&b!=null&&mins>=a&&mins<b){open=true;until=(t[1]||'').trim()}});
+var x=r.querySelector('td').textContent;if(/24\s*h|24\/7|open 24|all day/i.test(x)){open=true;until='';return}
+var t=x.split(/[–—-]/);var a=tm(t[0]||''),b=tm(t[1]||'');if(a!=null&&b!=null&&(b>a?(mins>=a&&mins<b):(mins>=a||mins<b))){open=true;until=(t[1]||'').trim()}});
 document.querySelectorAll('[data-hours]').forEach(function(o){if(!known)return;if(!('dot' in o.dataset))o.textContent=open?(o.dataset.long&&until?'Open now · until '+until:'Open now'):'Closed now';o.classList.toggle('is-open',open)})})();
 </script></body></html>
-<!-- echo:c8d6d74f9b55 -->
+<!-- echo:acdbde8260c2 -->

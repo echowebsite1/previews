@@ -63,10 +63,10 @@ footer{text-align:center;padding:30px 0 110px;opacity:.7;font-size:14px}
 <main><div class="wrap hero"><div><span class="eyebrow">Kitchen design shop · West California Street, Jacksonville, OR</span><h1>Stylish storage. Smart design. Right on <em>West California</em></h1><p class="lede">Explore innovative kitchen solutions that enhance your cooking space. Discover unique designs and practical storage options.</p>
 <div class="ctas"><a class="btn solid" href="tel:+15418995736">Call (541) 899-5736</a><a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=140+West+California+Street%2C+Jacksonville%2C+OR" target="_blank" rel="noopener">Get directions</a>
 </div></div>
-<div class="polas"><div class="pola"><img class="" src="img/lib-restaurant-0.jpg" alt="Sample photo for Jacksonville Pot Rack&#x27;s new site" width="1536" height="1024"></div><div class="pola"><img class="" src="img/lib-restaurant-1.jpg" alt="Sample photo for Jacksonville Pot Rack&#x27;s new site" width="1024" height="1024" loading="lazy"></div>
+<div class="polas"><div class="pola"><img class="" src="img/lib-home-0.jpg" alt="Sample photo for Jacksonville Pot Rack&#x27;s new site" width="1536" height="1024"></div><div class="pola"><img class="" src="img/lib-home-1.jpg" alt="Sample photo for Jacksonville Pot Rack&#x27;s new site" width="1024" height="1024" loading="lazy"></div>
 <div class="stamp" data-hours data-long="1">Come on in</div></div></div>
 <section id="menu"><div class="wrap"><div class="board reveal"><h2>Kitchen Essentials</h2><ul><li><span class="t">Pot Racks</span><span class="l">Organize your pots and pans with stylish hanging racks.</span></li><li><span class="t">Storage Solutions</span><span class="l">Find unique cabinetry that maximizes your kitchen space.</span></li><li><span class="t">Countertop Displays</span><span class="l">Showcase your favorite kitchen tools and decor with flair.</span></li><li><span class="t">Accessories</span><span class="l">Browse a variety of kitchen accessories that complement your style.</span></li></ul></div></div></section>
-<section><div class="wrap story"><figure class="reveal"><img class="" src="img/lib-restaurant-2.jpg" alt="Sample photo for Jacksonville Pot Rack&#x27;s new site" width="1024" height="1024" loading="lazy"></figure><div class="reveal"><h2>Your Kitchen, Reimagined</h2><p class="body">Stop by to see how we can transform your cooking space. Our designs focus on style and functionality.</p>
+<section><div class="wrap story"><figure class="reveal"><img class="" src="img/lib-home-2.jpg" alt="Sample photo for Jacksonville Pot Rack&#x27;s new site" width="1024" height="1024" loading="lazy"></figure><div class="reveal"><h2>Your Kitchen, Reimagined</h2><p class="body">Stop by to see how we can transform your cooking space. Our designs focus on style and functionality.</p>
 <div class="hours"><table aria-label="Hours"><tr data-days="Holidays, Mon–Sun"><th>Holidays, Mon–Sun</th><td>10:30 AM – 5:00 PM</td></tr></table></div></div></div></section>
 <section class="visit" id="visit"><div class="wrap reveal"><h2>Step in for fresh ideas and inspiration.</h2><address>140 West California Street, Jacksonville, OR</address>
 <a class="num" href="tel:+15418995736">(541) 899-5736</a><a class="mail" href="mailto:thepotrack@aol.com">thepotrack@aol.com</a>
@@ -82,9 +82,11 @@ var D=['sun','mon','tue','wed','thu','fri','sat'],now=new Date(),day=now.getDay(
 function days(s){s=s.toLowerCase().replace(/[–—]/g,'-');var out=[];s.split(/[,&]|\band\b/).forEach(function(p){var m=p.match(/(sun|mon|tue|wed|thu|fri|sat)[a-z]*\s*-\s*(sun|mon|tue|wed|thu|fri|sat)/);
 if(m){var a=D.indexOf(m[1]),b=D.indexOf(m[2]);for(var i=a;;i=(i+1)%7){out.push(i);if(i===b)break}}else{var k=p.match(/(sun|mon|tue|wed|thu|fri|sat)/);if(k)out.push(D.indexOf(k[1]))}});
 if(/daily|every day|7 days/.test(s))out=[0,1,2,3,4,5,6];return out}
-function tm(s){var m=s.match(/(\d{1,2})(?::(\d\d))?\s*(am|pm)/i);if(!m)return null;var h=+m[1]%12+(m[3].toLowerCase()==='pm'?12:0);return h*60+(+(m[2]||0))}
+function tm(s){if(/midnight/i.test(s))return 0;if(/noon/i.test(s))return 720;var m=s.match(/(\d{1,2})(?::(\d\d))?\s*(am|pm)/i);if(!m)return null;var h=+m[1]%12+(m[3].toLowerCase()==='pm'?12:0);return h*60+(+(m[2]||0))}
+// 2026-11-30: the 24-hour Baltimore Locksmith showed "Closed now" ("Open 24 hours" has no times); overnight hours too
 var open=false,known=false,until='';document.querySelectorAll('tr[data-days]').forEach(function(r){if(days(r.dataset.days).indexOf(day)<0)return;r.classList.add('today');known=true;
-var t=r.querySelector('td').textContent.split(/[–—-]/);var a=tm(t[0]||''),b=tm(t[1]||'');if(a!=null&&b!=null&&mins>=a&&mins<b){open=true;until=(t[1]||'').trim()}});
+var x=r.querySelector('td').textContent;if(/24\s*h|24\/7|open 24|all day/i.test(x)){open=true;until='';return}
+var t=x.split(/[–—-]/);var a=tm(t[0]||''),b=tm(t[1]||'');if(a!=null&&b!=null&&(b>a?(mins>=a&&mins<b):(mins>=a||mins<b))){open=true;until=(t[1]||'').trim()}});
 document.querySelectorAll('[data-hours]').forEach(function(o){if(!known)return;if(!('dot' in o.dataset))o.textContent=open?(o.dataset.long&&until?'Open now · until '+until:'Open now'):'Closed now';o.classList.toggle('is-open',open)})})();
 </script></body></html>
-<!-- echo:43199842a621 -->
+<!-- echo:c1593eb7019d -->

@@ -1,0 +1,271 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Smarlyn Beauty Supply · Hairdresser supply in Worcester, MA</title><meta name="description" content="Find everything you need for your hair care routine. Stock up on products that keep your style fresh."><meta name="robots" content="noindex, nofollow"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Italiana&family=Jost:wght@300;400;500;600;700&display=swap" rel="stylesheet"><style>
+:root{--bg:#f6f1ea;--paper:#fffdf9;--text:#2a2524;--muted:#6f6764;--accent:#712841;--soft:#eedde3;--mist:#f7f0f2;--display:"Italiana",Georgia,serif;--body:"Jost",system-ui,sans-serif}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--text);font:300 17px/1.75 var(--body);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{max-width:100%;display:block}a{color:inherit}.wrap{width:min(1080px,100% - 48px);margin-inline:auto}
+body::before,body::after{content:"";position:fixed;z-index:-1;border-radius:50%;filter:blur(70px);opacity:.55}
+body::before{width:520px;height:520px;left:-160px;top:-140px;background:var(--soft)}body::after{width:420px;height:420px;right:-140px;top:38%;background:var(--mist)}
+.top{position:fixed;inset:0 0 auto;z-index:20;display:flex;align-items:center;justify-content:space-between;padding:18px max(24px,calc((100% - 1080px)/2));transition:background .25s,box-shadow .25s}
+.top.solid{background:rgba(246,241,234,.9);backdrop-filter:blur(10px);box-shadow:0 1px 0 rgba(0,0,0,.06)}
+.mark{display:flex;align-items:center;gap:12px;font:400 22px/1 var(--display);letter-spacing:.02em;text-decoration:none}.mark .logo{width:40px;height:40px;object-fit:contain;border-radius:50%;background:#fff}
+.top nav{display:flex;gap:28px;font-size:14px;letter-spacing:.12em;text-transform:uppercase}.top nav a{text-decoration:none;opacity:.75}.top nav a:hover{opacity:1}
+.hero{text-align:center;padding:150px 0 30px}
+.eyebrow{font-size:12px;letter-spacing:.32em;text-transform:uppercase;color:var(--accent);font-weight:500}
+h1{font:400 clamp(50px,7.6vw,104px)/1 var(--display);margin:18px auto 22px;max-width:16ch;letter-spacing:-.005em;text-wrap:balance}
+.lede{max-width:46ch;margin:0 auto 32px;color:var(--muted);font-size:19px}
+.ctas{display:flex;flex-wrap:wrap;gap:12px;justify-content:center}
+.btn{display:inline-flex;padding:15px 28px;border-radius:999px;font-weight:500;font-size:15px;letter-spacing:.06em;text-transform:uppercase;text-decoration:none;transition:background .2s,color .2s}
+.btn.solid{background:var(--accent);color:#fff}.btn.solid:hover{background:var(--text)}.btn.line{border:1px solid var(--accent);color:var(--accent)}.btn.line:hover{background:var(--accent);color:#fff}
+.open{display:block;margin-top:18px;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}.open.is-open{color:var(--accent)}
+.arch{width:min(620px,100%);margin:48px auto 0;aspect-ratio:16/11;border-radius:999px 999px 28px 28px;overflow:hidden;box-shadow:0 40px 80px -40px rgba(60,40,30,.45)}
+.arch img{width:100%;height:100%;object-fit:cover}
+section{padding:clamp(64px,8vw,104px) 0}
+.title{text-align:center;margin-bottom:44px}.title h2{font:400 clamp(40px,5.4vw,70px)/1.05 var(--display);margin:10px 0 0}
+.menu{list-style:none;padding:0;margin:0 auto;max-width:860px;display:grid;grid-template-columns:1fr 1fr;gap:6px 56px}
+.menu li{padding:18px 0}.menu .row{display:flex;align-items:baseline;gap:12px}.menu h3{font:400 28px/1.15 var(--display);margin:0}
+.menu .dots{flex:1;border-bottom:1px dotted color-mix(in srgb,var(--text) 35%,transparent);transform:translateY(-6px)}.menu .leaf{color:var(--accent);font-size:15px}
+.menu p{margin:6px 0 0;color:var(--muted);font-size:16px}
+.pair{display:grid;grid-template-columns:1fr 1.1fr 1fr;gap:clamp(20px,4vw,48px);align-items:center}
+.pair figure{margin:0;aspect-ratio:3/4;border-radius:999px 999px 20px 20px;overflow:hidden}.pair figure:last-child{margin-top:70px}.pair figure img{width:100%;height:100%;object-fit:cover}
+.pair .text{text-align:center}.pair .text h2{font:400 clamp(36px,4.2vw,56px)/1.05 var(--display);margin:8px 0 16px}.pair .text p{color:var(--muted);margin:0 0 26px}
+.hours{background:var(--paper);border-radius:24px;padding:12px 26px;box-shadow:0 20px 50px -30px rgba(60,40,30,.35);text-align:left}
+table{border-collapse:collapse;width:100%;font-size:15px}th,td{padding:11px 0;border-bottom:1px solid rgba(0,0,0,.07);text-align:left}tr:last-child th,tr:last-child td{border-bottom:0}
+th{font-weight:500}td{text-align:right}tr.today th,tr.today td{color:var(--accent);font-weight:600}
+.visit{text-align:center}.visit address{font-style:normal;font-size:19px;margin:18px 0 12px}
+.visit .num{display:block;font:400 clamp(34px,4vw,52px)/1.1 var(--display);text-decoration:none;color:var(--accent)}.visit .mail{display:block;color:var(--muted);margin:6px 0 26px;word-break:break-all}
+footer{text-align:center;padding:30px 0 110px;color:var(--muted);font-size:13px;letter-spacing:.08em}
+.tag{position:fixed;left:16px;bottom:16px;z-index:30;padding:7px 14px;border-radius:999px;background:rgba(42,37,36,.78);color:#fff;font-size:12px;letter-spacing:.04em}
+.mbar{display:none}.reveal{opacity:0;transform:translateY(16px);transition:opacity .8s,transform .8s}.reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}}
+@media (max-width:900px){.top nav{display:none}.menu{grid-template-columns:1fr}.pair{grid-template-columns:1fr 1fr}.pair .text{grid-column:1/-1;order:-1}.pair figure:last-child{margin-top:40px}}
+@media (max-width:560px){.wrap{width:calc(100% - 36px)}.hero{padding:118px 0 10px}.arch{aspect-ratio:4/5}
+  .mbar{display:grid;grid-template-columns:1fr 1fr;gap:8px;position:fixed;inset:auto 0 0;z-index:25;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:var(--bg);box-shadow:0 -1px 0 rgba(0,0,0,.06)}
+  .mbar a{text-align:center;padding:14px;border-radius:999px;text-decoration:none;background:var(--accent);color:#fff;font-weight:500}.mbar a+a{background:var(--paper);color:var(--accent);border:1px solid var(--accent)}.tag{bottom:80px}}
+:root{--bg:#f6f1f3}
+.arch{width:min(470px,90%);aspect-ratio:1;border-radius:50%;box-shadow:0 0 0 14px var(--paper),0 0 0 15px var(--soft),0 40px 80px -40px rgba(40,40,40,.45)}
+.pair figure{aspect-ratio:1;border-radius:50%}.pair figure:last-child{margin-top:0}.menu .leaf{display:none}:root{--f-accent:var(--accent,var(--rich,#e56c95));--f-bg:var(--bg,var(--paper,#fff));--f-text:var(--text,var(--ink,#16181c));--fx-wt:1.5s;--fx-ws:130ms;--fx-wy:.18em;--fx-wb:18px;--fx-ease:cubic-bezier(.25,.6,.3,1);--fx-kt:1.1s;--fx-cur:fx-fade;--fx-nm:fx-soft;--fx-ring:11s;--f-glow:#e56c95;--f-glow2:#e5a080;--f-line:color-mix(in srgb,var(--f-text) 14%,transparent);--f-aura:.36;--f-grain:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20width%3D%27200%27%20height%3D%27200%27%3E%3Cfilter%20id%3D%27n%27%3E%3CfeTurbulence%20type%3D%27fractalNoise%27%20baseFrequency%3D%27.9%27%20numOctaves%3D%272%27%20stitchTiles%3D%27stitch%27%2F%3E%3CfeColorMatrix%20values%3D%270%200%200%200%200%200%200%200%200%200%200%200%200%200%200%200%200%200%20.5%20-.1%27%2F%3E%3C%2Ffilter%3E%3Crect%20width%3D%27200%27%20height%3D%27200%27%20filter%3D%27url%28%23n%29%27%2F%3E%3C%2Fsvg%3E")}
+.fx-aura{position:fixed;inset:0;z-index:-1;overflow:hidden;pointer-events:none;opacity:var(--f-aura)}
+.fx-aura i{position:absolute;width:64vmax;height:64vmax;border-radius:50%;background:radial-gradient(closest-side,var(--c),transparent)}
+.fx-aura i:nth-child(1){--c:var(--f-glow);left:-22vmax;top:-26vmax}
+.fx-aura i:nth-child(2){--c:var(--f-glow2);right:-26vmax;top:16vh}
+.fx-aura i:nth-child(3){--c:var(--f-glow);width:46vmax;height:46vmax;left:0;top:0;translate:calc(var(--px,72vw) - 50%) calc(var(--py,84vh) - 50%);transition:translate 1.3s cubic-bezier(.2,.7,.1,1)}
+.fx-aura::after{content:"";position:absolute;inset:0;background:var(--f-grain) 0 0/200px 200px}
+.fx-ghost{position:absolute;right:-7vmin;bottom:12vh;width:60vmin;height:60vmin;fill:none;stroke:var(--f-glow);stroke-width:.45;stroke-linecap:round;stroke-linejoin:round;opacity:.55;rotate:-12deg}
+.fx .fx-ghost{animation:fx-ghost 26s ease-in-out infinite alternate}
+.fx-ico svg{display:block;width:clamp(54px,11vw,92px);height:auto;fill:none;stroke:var(--f-glow);stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.fx-ico svg *{stroke-dasharray:1;stroke-dashoffset:1;animation:fx-draw .85s cubic-bezier(.5,0,.2,1) .05s forwards}
+.fx .fx-lw{opacity:.22;transition:opacity .5s}.fx .fx-lw.on{opacity:1}
+@keyframes fx-draw{to{stroke-dashoffset:0}}
+@keyframes fx-ghost{to{translate:-4vmin -5vh;rotate:-3deg}}
+header.top.solid{top:10px;left:max(10px,calc((100% - 1180px)/2));right:max(10px,calc((100% - 1180px)/2));padding:9px 12px 9px 20px;border-radius:999px;
+  background:color-mix(in srgb,var(--f-bg) 66%,transparent);-webkit-backdrop-filter:blur(18px) saturate(1.7);backdrop-filter:blur(18px) saturate(1.7);
+  box-shadow:0 14px 44px -18px rgba(0,0,0,.45),inset 0 0 0 1px var(--f-line)}
+.mbar{background:color-mix(in srgb,var(--f-bg) 72%,transparent);-webkit-backdrop-filter:blur(18px) saturate(1.6);backdrop-filter:blur(18px) saturate(1.6)}
+h1 .hl{background:linear-gradient(90deg,var(--f-accent),var(--f-glow2),var(--f-accent));background-size:200% 100%;-webkit-background-clip:text;background-clip:text;
+  color:transparent;-webkit-text-fill-color:transparent}
+main img:not(.logo){cursor:zoom-in}
+.fx-lb{position:fixed;inset:0;z-index:900;display:none;place-items:center;background:rgba(8,9,12,.86);-webkit-backdrop-filter:blur(16px);backdrop-filter:blur(16px);
+  opacity:0;transition:opacity .3s;cursor:zoom-out;touch-action:pan-y}
+.fx-lb.on{opacity:1}
+.fx-lb img{max-width:92vw;max-height:82vh;width:auto;height:auto;border-radius:14px;box-shadow:0 40px 120px rgba(0,0,0,.6);cursor:default}
+.fx-lb button{position:absolute;width:48px;height:48px;border-radius:50%;border:1px solid rgba(255,255,255,.24);background:rgba(255,255,255,.12);color:#fff;
+  font:400 26px/1 system-ui,sans-serif;cursor:pointer;-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
+.fx-lb .fx-x{top:16px;right:16px}.fx-lb .fx-p{left:14px;top:50%;margin-top:-24px}.fx-lb .fx-n{right:14px;top:50%;margin-top:-24px}
+.fx-lb small{position:absolute;left:0;right:0;bottom:20px;text-align:center;color:rgba(255,255,255,.78);font:500 14px/1.3 system-ui,sans-serif}
+.fx-lb.one .fx-p,.fx-lb.one .fx-n,.fx-lb.one small{display:none}
+.fx{--fx-d:.12s}.fx.fx-intro{--fx-d:1.3s}
+.fx header.top{transition:top .5s cubic-bezier(.2,.7,.1,1),left .5s cubic-bezier(.2,.7,.1,1),right .5s cubic-bezier(.2,.7,.1,1),padding .5s cubic-bezier(.2,.7,.1,1),
+  border-radius .5s,background .3s,color .3s,box-shadow .3s}
+.fx-curtain{position:fixed;inset:0;z-index:1000;display:grid;place-items:center;align-content:center;gap:20px;padding:24px;text-align:center;background:var(--f-bg);color:var(--f-text);
+  animation:var(--fx-cur,fx-lift) .75s cubic-bezier(.76,0,.24,1) .95s forwards}
+.fx-curtain b{font:700 clamp(30px,7vw,84px)/1.04 var(--display,system-ui);letter-spacing:-.02em;animation:var(--fx-nm,fx-name) .8s cubic-bezier(.2,.7,.1,1) both}
+.fx-curtain i{position:absolute;left:0;bottom:0;height:3px;width:100%;background:linear-gradient(90deg,var(--f-glow),var(--f-glow2));transform-origin:0 50%;
+  animation:fx-load .95s cubic-bezier(.3,.6,.2,1) both}
+.fx-bar{position:fixed;left:0;top:0;height:3px;width:100%;z-index:60;transform:scaleX(0);transform-origin:0 50%;pointer-events:none;
+  background:linear-gradient(90deg,var(--f-glow),var(--f-glow2))}
+.fx:not(.fx-go) main h1{visibility:hidden}
+.fx:not(.fx-go) .hero :is(.eyebrow,.kicker,.lede,.ctas,.frame,.arch,.polas),.fx:not(.fx-go) .hero>.open{opacity:0}
+.fx-w{display:inline-block}
+.fx .fx-w,.fx .fx-wi{opacity:0;filter:blur(var(--fx-wb,12px));animation:fx-word var(--fx-wt,.95s) var(--fx-ease,cubic-bezier(.2,.7,.1,1)) forwards;
+  animation-delay:calc(var(--fx-d) + var(--i,0)*var(--fx-ws,85ms))}
+.fx .fx-w{transform:translateY(var(--fx-wy,.42em)) rotate(var(--fx-wr,0deg)) scale(var(--fx-wsc,1))}
+.fx.fx-go .hero :is(.eyebrow,.kicker){animation:fx-rise .8s cubic-bezier(.2,.7,.1,1) var(--fx-d) both}
+.fx.fx-go .hero .lede{animation:fx-rise .9s cubic-bezier(.2,.7,.1,1) calc(var(--fx-d) + .5s) both}
+.fx.fx-go .hero .ctas,.fx.fx-go .hero>.open{animation:fx-rise .9s cubic-bezier(.2,.7,.1,1) calc(var(--fx-d) + .68s) both}
+.fx.fx-go .hero :is(.frame,.arch,.polas){animation:fx-pop 1.2s cubic-bezier(.2,.7,.1,1) calc(var(--fx-d) + .3s) both}
+.fx .fx-kid{opacity:0;translate:0 26px;rotate:x 24deg;scale:.96;transform-origin:50% 100%;transition:opacity var(--fx-kt,.75s) cubic-bezier(.2,.7,.1,1),
+  translate var(--fx-kt,.75s) var(--fx-ease,cubic-bezier(.2,.7,.1,1)),rotate var(--fx-kt,.75s) var(--fx-ease,cubic-bezier(.2,.7,.1,1)),
+  scale var(--fx-kt,.75s) var(--fx-ease,cubic-bezier(.2,.7,.1,1));transition-delay:calc(var(--i,0)*80ms + .08s)}
+.fx .in .fx-kid,.fx .in.fx-kid{opacity:1;translate:0 0;rotate:x 0deg;scale:1}
+.fx .fx-r:not(.in){rotate:x 22deg;scale:.94}
+.fx:not(.fx-go) .hero-img{filter:blur(16px) brightness(.55);scale:1.18}
+.fx.fx-go .hero-img{animation:drift 18s ease-out forwards,fx-focus 1.7s cubic-bezier(.2,.7,.1,1) var(--fx-d) both}
+.fx-ring{position:absolute;inset:0;border-radius:inherit;padding:1.5px;pointer-events:none;opacity:.6;transition:opacity .35s;
+  background:conic-gradient(from var(--fx-ang),transparent 0 16%,var(--f-glow) 30%,var(--f-glow2) 42%,transparent 58% 100%);
+  -webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude}
+:hover>.fx-ring{opacity:1}
+.fx .fx-see>.fx-ring{animation:fx-spin var(--fx-ring,7s) linear infinite}
+::selection{background:var(--f-glow);color:#fff}
+html{scrollbar-color:var(--f-glow) transparent}
+a:focus-visible,button:focus-visible{outline:2px solid var(--f-glow);outline-offset:3px}
+.fx .fx-img{clip-path:inset(0 0 100% 0)}
+.fx .fx-img.in{clip-path:inset(0 0 0 0);transition:clip-path 1.15s cubic-bezier(.2,.7,.1,1)}
+.fx .band img{height:124%;top:-12%}
+.fx-spot{position:absolute;inset:0;border-radius:inherit;pointer-events:none;opacity:0;transition:opacity .35s;
+  background:radial-gradient(260px circle at var(--mx,50%) var(--my,50%),color-mix(in srgb,var(--f-glow) 30%,transparent),transparent 70%)}
+:hover>.fx-spot{opacity:1}
+.fx .fx-aura i:nth-child(1){animation:fx-a1 22s ease-in-out infinite alternate}.fx .fx-aura i:nth-child(2){animation:fx-a2 28s ease-in-out infinite alternate}
+.fx .fx-aura i:nth-child(3){animation:fx-a3 34s ease-in-out infinite alternate}
+.fx h1 .hl{animation:fx-flow 7s linear infinite}
+.fx .btn.solid{background-image:linear-gradient(110deg,transparent 38%,rgba(255,255,255,.34) 50%,transparent 62%);background-size:230% 100%;background-repeat:no-repeat;
+  background-position:130% 0;animation:fx-shine 5.5s ease-in-out 2.4s infinite}
+.fx .hero .btn.solid{box-shadow:0 10px 36px -12px var(--f-glow);animation:fx-shine 5.5s ease-in-out 2.4s infinite,fx-pulse 3.4s ease-in-out 3s infinite}
+@property --fx-ang{syntax:'<angle>';inherits:false;initial-value:0deg}
+@keyframes fx-spin{to{--fx-ang:360deg}}
+@keyframes fx-focus{from{filter:blur(16px) brightness(.55);scale:1.18}}
+@keyframes fx-pulse{50%{box-shadow:0 14px 56px -6px var(--f-glow)}}
+@keyframes fx-lift{to{transform:translateY(-102%)}}
+@keyframes fx-slash{from{clip-path:polygon(0 0,100% 0,100% 100%,0 100%)}to{clip-path:polygon(140% 0,140% 0,140% 100%,100% 100%)}}
+@keyframes fx-fade{to{opacity:0;transform:scale(1.07);visibility:hidden}}
+@keyframes fx-round{to{transform:translateY(-106%);border-radius:0 0 50% 50%/0 0 22% 22%}}
+@keyframes fx-slam{from{opacity:0;transform:scale(1.6);letter-spacing:.12em}}
+@keyframes fx-soft{from{opacity:0;filter:blur(22px);letter-spacing:.16em}}
+@keyframes fx-name{from{opacity:0;filter:blur(12px);transform:translateY(.3em)}}
+@keyframes fx-load{from{transform:scaleX(0)}}
+@keyframes fx-word{to{opacity:1;filter:blur(0);transform:none}}
+@keyframes fx-rise{from{opacity:0;translate:0 22px}}
+@keyframes fx-pop{from{opacity:0;scale:.92;translate:0 34px;filter:blur(8px)}}
+@keyframes fx-a1{to{transform:translate(16vmax,12vmax) scale(1.18)}}
+@keyframes fx-a2{to{transform:translate(-14vmax,16vmax) scale(.86)}}
+@keyframes fx-a3{to{transform:scale(1.2)}}
+@keyframes fx-flow{to{background-position:200% 0}}
+@keyframes fx-shine{0%,60%{background-position:130% 0}100%{background-position:-130% 0}}
+</style><meta name="theme-color" content="#f6f1ea"><link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%2064%2064%27%3E%3Crect%20width%3D%2764%27%20height%3D%2764%27%20rx%3D%2716%27%20fill%3D%27%23c2557a%27%2F%3E%3Ctext%20x%3D%2732%27%20y%3D%2745%27%20font-size%3D%2738%27%20font-weight%3D%27700%27%20text-anchor%3D%27middle%27%20fill%3D%27%23ffffff%27%20font-family%3D%27Arial%2Csans-serif%27%3ES%3C%2Ftext%3E%3C%2Fsvg%3E"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "LocalBusiness", "name": "Smarlyn Beauty Supply", "description": "Find everything you need for your hair care routine. Stock up on products that keep your style fresh.", "telephone": "+18009720592", "address": "702 Main Street, Worcester, MA, 01610-3166"}</script><noscript><style>.reveal{opacity:1!important;transform:none!important}</style></noscript><style id="claim-style">
+#claim{position:fixed;left:16px;bottom:16px;z-index:60;font:600 13px/1.4 system-ui,-apple-system,Segoe UI,sans-serif}
+#claim>button{border:0;cursor:pointer;padding:9px 14px;border-radius:999px;background:rgba(17,17,17,.86);color:#fff;font:inherit;
+ box-shadow:0 6px 20px -8px rgba(0,0,0,.5);display:flex;gap:8px;align-items:center}
+#claim>button b{background:#fff;color:#111;border-radius:999px;padding:2px 9px;font-weight:700}
+#claim .card{display:none;position:absolute;left:0;bottom:calc(100% + 10px);width:min(320px,calc(100vw - 32px));box-sizing:border-box;
+ background:#fff;color:#16181c;border-radius:16px;padding:16px 16px 14px;box-shadow:0 18px 50px -12px rgba(0,0,0,.45);font-weight:400;font-size:15px;line-height:1.5}
+#claim.open .card{display:block}#claim .card h3{margin:0 0 6px;font-size:17px;line-height:1.25}#claim .card p{margin:0 0 10px}
+#claim .card .yes{display:block;text-align:center;text-decoration:none;background:#16181c;color:#fff;border-radius:11px;padding:12px;font-weight:700;margin-top:4px}
+#claim .card .small{color:#5d626b;font-size:13px;margin:8px 0 0}
+#claim .card .x{position:absolute;top:8px;right:10px;border:0;background:none;font-size:20px;color:#888;cursor:pointer}
+@media (max-width:560px){#claim.site{bottom:80px}}
+</style><meta property="og:type" content="website"><meta property="og:url" content="https://echowebsite1.github.io/previews/smarlyn-beauty-supply-e40666/"><meta property="og:title" content="Smarlyn Beauty Supply · Hairdresser supply in Worcester, MA"><meta property="og:description" content="Find everything you need for your hair care routine. Stock up on products that keep your style fresh."><meta property="og:image" content="https://echowebsite1.github.io/previews/smarlyn-beauty-supply-e40666/share.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Smarlyn Beauty Supply · Hairdresser supply in Worcester, MA"><meta name="twitter:card" content="summary_large_image"></head><body><div class="fx-aura" aria-hidden="true"><i></i><i></i><i></i><svg class="fx-ghost" viewBox="0 0 48 48" aria-hidden="true"><circle cx="14" cy="36" r="5"/><circle cx="34" cy="36" r="5"/><path d="M17.5 32L36 8M30.5 32L12 8"/></svg></div><script>
+(function(){var d=document,h=d.documentElement;try{if(navigator.webdriver||matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+h.classList.add('fx');setTimeout(function(){h.classList.add('fx-go')},2600);
+var s=null;try{s=sessionStorage}catch(e){}if(!s||s.getItem('fx'))return;s.setItem('fx','1');h.classList.add('fx-intro');
+var c=d.createElement('div');c.className='fx-curtain';c.setAttribute('aria-hidden','true');var k="\u003csvg viewBox=\"0 0 48 48\">\u003ccircle pathLength=\"1\" cx=\"14\" cy=\"36\" r=\"5\"/>\u003ccircle pathLength=\"1\" cx=\"34\" cy=\"36\" r=\"5\"/>\u003cpath pathLength=\"1\" d=\"M17.5 32L36 8M30.5 32L12 8\"/>\u003c/svg>";if(k){var g=d.createElement('span');g.className='fx-ico';g.innerHTML=k;c.appendChild(g)}
+var b=d.createElement('b');b.textContent="Smarlyn Beauty Supply";c.appendChild(b);
+c.appendChild(d.createElement('i'));d.body.appendChild(c);setTimeout(function(){c.remove()},1900)}catch(e){}})();
+</script><header class="top" id="top"><a class="mark" href="#"><span>Smarlyn Beauty Supply</span></a><nav><a href="#menu">Your beauty supply</a><a href="#visit">Visit</a></nav></header>
+<main><div class="wrap hero"><span class="eyebrow">Hairdresser supply · Main Street, Worcester, MA</span><h1>Hair tools. Color options. Right on Main.</h1><p class="lede">Find everything you need for your hair care routine. Stock up on products that keep your style fresh.</p>
+<div class="ctas"><a class="btn solid" href="tel:+18009720592">Call (800) 972-0592</a><a class="btn line" href="https://www.google.com/maps/search/?api=1&amp;query=702+Main+Street%2C+Worcester%2C+MA%2C+01610-3166" target="_blank" rel="noopener">Directions</a>
+</div><span class="open" data-hours data-long="1"></span>
+<div class="arch"><img class="" src="img/lib-salon-0.jpg" alt="Sample photo for Smarlyn Beauty Supply&#x27;s new site" width="1536" height="1024" fetchpriority="high"></div></div>
+<section id="menu"><div class="wrap"><div class="title reveal"><span class="eyebrow">Menu</span><h2>Your beauty supply</h2></div><ul class="menu"><li class="reveal"><div class="row"><h3>Hair Color</h3><span class="dots"></span><span class="leaf">✿</span></div><p>Explore a range of vibrant colors for all hair types and styles.</p></li><li class="reveal"><div class="row"><h3>Styling Tools</h3><span class="dots"></span><span class="leaf">✿</span></div><p>Choose from a variety of brushes, combs, and styling devices.</p></li><li class="reveal"><div class="row"><h3>Shampoos &amp; Conditioners</h3><span class="dots"></span><span class="leaf">✿</span></div><p>Discover nourishing products that cleanse and hydrate your hair.</p></li><li class="reveal"><div class="row"><h3>Hair Accessories</h3><span class="dots"></span><span class="leaf">✿</span></div><p>Find clips, bands, and more to perfect your look effortlessly.</p></li></ul></div></section>
+<section><div class="wrap pair"><figure class="reveal"><img class="" src="img/lib-salon-1.jpg" alt="Sample photo for Smarlyn Beauty Supply&#x27;s new site" width="1024" height="1024" loading="lazy"></figure><div class="text reveal"><span class="eyebrow">About</span><h2>Elevate your hair game</h2><p>Swing by for the latest in hair care and styling products. Whether you&#x27;re a pro or just starting out, we have what you need.</p>
+<div class="hours"><table aria-label="Hours"><tr data-days="Mon–Sat"><th>Mon–Sat</th><td>9:00 AM – 7:00 PM</td></tr><tr data-days="Sun"><th>Sun</th><td>9:00 AM – 3:00 PM</td></tr></table></div></div><figure class="reveal"><img class="" src="img/lib-salon-2.jpg" alt="Sample photo for Smarlyn Beauty Supply&#x27;s new site" width="1024" height="1024" loading="lazy"></figure></div></section>
+<section class="visit" id="visit"><div class="wrap reveal"><span class="eyebrow">Visit</span><div class="title" style="margin:10px 0 0"><h2>Stop in and see what&#x27;s new today.</h2></div>
+<address>702 Main Street, Worcester, MA, 01610-3166</address><a class="num" href="tel:+18009720592">(800) 972-0592</a><a class="mail" href="mailto:smarlynbeautysuppy@gmail.com">smarlynbeautysuppy@gmail.com</a>
+<div class="ctas"><a class="btn solid" href="https://www.google.com/maps/search/?api=1&amp;query=702+Main+Street%2C+Worcester%2C+MA%2C+01610-3166" target="_blank" rel="noopener">Get directions</a><a class="btn line" href="mailto:smarlynbeautysuppy@gmail.com">Send an email</a></div></div></section>
+</main><footer>© 2026 Smarlyn Beauty Supply · Worcester, MA</footer>
+<div id="claim" class="site"><div class="card" role="dialog" aria-label="About this preview"><button class="x" aria-label="Close" onclick="event.stopPropagation();this.closest('#claim').classList.remove('open')">×</button><h3>This preview was made for Smarlyn Beauty Supply</h3><p>Dennis Goodwin built it for free so you can see it working first. It isn't live yet and nobody else can find it. If you'd like it as your real website, just reply <b>"yes"</b> to Dennis Goodwin's email and he'll take care of the rest.</p><p>Some photos are examples for now. They can be swapped for your own.</p><p class="small">Nothing to pay unless you decide you want it.</p></div><button type="button" onclick="this.parentNode.classList.toggle('open')">Preview <b>want this site?</b></button></div>
+<nav class="mbar"><a href="tel:+18009720592">Call</a><a href="https://www.google.com/maps/search/?api=1&amp;query=702+Main+Street%2C+Worcester%2C+MA%2C+01610-3166" target="_blank" rel="noopener">Directions</a></nav>
+<script>
+(function(){var t=document.getElementById('top');if(t){var f=function(){t.classList.toggle('solid',scrollY>40)};f();addEventListener('scroll',f,{passive:true})}
+var io='IntersectionObserver'in window?new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12}):null;
+document.querySelectorAll('.reveal').forEach(function(el){io?io.observe(el):el.classList.add('in')});
+var D=['sun','mon','tue','wed','thu','fri','sat'],now=new Date(),day=now.getDay(),mins=now.getHours()*60+now.getMinutes();
+function days(s){s=s.toLowerCase().replace(/[–—]/g,'-');var out=[];s.split(/[,&]|\band\b/).forEach(function(p){var m=p.match(/(sun|mon|tue|wed|thu|fri|sat)[a-z]*\s*-\s*(sun|mon|tue|wed|thu|fri|sat)/);
+if(m){var a=D.indexOf(m[1]),b=D.indexOf(m[2]);for(var i=a;;i=(i+1)%7){out.push(i);if(i===b)break}}else{var k=p.match(/(sun|mon|tue|wed|thu|fri|sat)/);if(k)out.push(D.indexOf(k[1]))}});
+if(/daily|every day|7 days/.test(s))out=[0,1,2,3,4,5,6];return out}
+function tm(s){if(/midnight/i.test(s))return 0;if(/noon/i.test(s))return 720;var m=s.match(/(\d{1,2})(?::(\d\d))?\s*(am|pm)/i);if(!m)return null;var h=+m[1]%12+(m[3].toLowerCase()==='pm'?12:0);return h*60+(+(m[2]||0))}
+// 2026-11-30: the 24-hour Baltimore Locksmith showed "Closed now" ("Open 24 hours" has no times); overnight hours too
+var open=false,known=false,until='';document.querySelectorAll('tr[data-days]').forEach(function(r){if(days(r.dataset.days).indexOf(day)<0)return;r.classList.add('today');known=true;
+var x=r.querySelector('td').textContent;if(/24\s*h|24\/7|open 24|all day/i.test(x)){open=true;until='';return}
+var t=x.split(/[–—-]/);var a=tm(t[0]||''),b=tm(t[1]||'');if(a!=null&&b!=null&&(b>a?(mins>=a&&mins<b):(mins>=a||mins<b))){open=true;until=(t[1]||'').trim()}});
+document.querySelectorAll('[data-hours]').forEach(function(o){if(!known)return;if(!('dot' in o.dataset))o.textContent=open?(o.dataset.long&&until?'Open now · until '+until:'Open now'):'Closed now';o.classList.toggle('is-open',open)})})();
+</script><script>
+(function(){var d=document,h=d.documentElement,B={"n": "Smarlyn Beauty Supply", "t": "+18009720592", "e": "smarlynbeautysuppy@gmail.com", "a": "702 Main Street, Worcester, MA, 01610-3166", "m": [130, 1500], "s": "Elevate your hair game"},fx=h.classList.contains('fx'),fine=matchMedia('(hover:hover) and (pointer:fine)').matches;
+function all(s,r){return Array.prototype.slice.call((r||d).querySelectorAll(s))}
+function safe(f){try{f()}catch(e){}}
+safe(function(){var c=d.querySelector('#visit .ctas');if(!c)return;var m=c.querySelector('a.btn.line')||c.querySelector('a.btn:not(.solid)')||c.querySelector('a.btn');
+function act(label,fn){var a=d.createElement('a');a.className=(m?m.className:'btn')+' fx-act';a.href='#visit';a.setAttribute('role','button');a.textContent=label;
+a.addEventListener('click',function(e){e.preventDefault();fn(a)});c.appendChild(a)}
+function esc(s){return String(s||'').replace(/([\\,;])/g,'\\$1')}
+if(B.t||B.e)act('Save contact',function(){var v=['BEGIN:VCARD','VERSION:3.0','FN:'+esc(B.n),'ORG:'+esc(B.n)];if(B.t)v.push('TEL;TYPE=WORK,VOICE:'+B.t);if(B.e)v.push('EMAIL;TYPE=WORK:'+B.e);
+if(B.a)v.push('ADR;TYPE=WORK:;;'+esc(B.a)+';;;;');v.push('URL:'+location.href.split('#')[0],'END:VCARD');
+var u=URL.createObjectURL(new Blob([v.join('\r\n')],{type:'text/vcard'})),l=d.createElement('a');l.href=u;l.download=(B.n.replace(/[^\w ]+/g,'').trim()||'contact')+'.vcf';
+d.body.appendChild(l);l.click();l.remove();setTimeout(function(){URL.revokeObjectURL(u)},4000)});
+if(navigator.share||navigator.clipboard)act('Share',function(a){var u=location.href.split('#')[0];if(navigator.share){navigator.share({title:d.title,url:u}).catch(function(){})}
+else{navigator.clipboard.writeText(u).then(function(){a.textContent='Link copied';setTimeout(function(){a.textContent='Share'},2200)},function(){})}})});
+safe(function(){var pics=all('main img').filter(function(i){return !i.classList.contains('logo')}),lb=null,big,cnt,cur=0;if(!pics.length)return;
+function show(i,from){cur=(i+pics.length)%pics.length;var t=pics[cur];big.src=t.currentSrc||t.src;big.alt=t.alt;cnt.textContent=(cur+1)+' / '+pics.length;
+if(from&&fx&&big.animate){var go=function(){var a=from.getBoundingClientRect(),b=big.getBoundingClientRect();if(!b.width)return;
+big.animate([{transform:'translate('+(a.left+a.width/2-b.left-b.width/2)+'px,'+(a.top+a.height/2-b.top-b.height/2)+'px) scale('+(a.width/b.width)+')',opacity:.4},{transform:'none',opacity:1}],
+{duration:480,easing:'cubic-bezier(.2,.8,.2,1)'})};if(big.decode)big.decode().then(go,go);else go()}}
+function shut(){if(!lb)return;lb.classList.remove('on');h.style.overflow='';setTimeout(function(){if(!lb.classList.contains('on'))lb.style.display='none'},300)}
+function open(i,from){if(!lb){lb=d.createElement('div');lb.className='fx-lb';lb.setAttribute('role','dialog');lb.setAttribute('aria-modal','true');lb.setAttribute('aria-label','Photos');
+big=d.createElement('img');cnt=d.createElement('small');lb.appendChild(big);lb.appendChild(cnt);big.addEventListener('click',function(e){e.stopPropagation()});
+[['fx-x','Close','\u00d7',shut],['fx-p','Previous','\u2039',function(){show(cur-1)}],['fx-n','Next','\u203a',function(){show(cur+1)}]].forEach(function(r){var b=d.createElement('button');
+b.type='button';b.className=r[0];b.setAttribute('aria-label',r[1]);b.textContent=r[2];b.addEventListener('click',function(e){e.stopPropagation();r[3]()});lb.appendChild(b)});
+lb.addEventListener('click',shut);var x0=null;lb.addEventListener('touchstart',function(e){x0=e.touches[0].clientX},{passive:true});
+lb.addEventListener('touchend',function(e){if(x0===null)return;var dx=e.changedTouches[0].clientX-x0;x0=null;if(Math.abs(dx)>44&&pics.length>1){e.preventDefault();show(cur+(dx<0?1:-1))}});
+d.body.appendChild(lb)}
+lb.classList.toggle('one',pics.length<2);lb.style.display='grid';h.style.overflow='hidden';show(i,from);requestAnimationFrame(function(){lb.classList.add('on')});
+var x=lb.querySelector('.fx-x');if(x)x.focus()}
+pics.forEach(function(p,i){p.addEventListener('click',function(){open(i,p)})});
+d.addEventListener('keydown',function(e){if(!lb||!lb.classList.contains('on'))return;if(e.key==='Escape')shut();if(e.key==='ArrowRight')show(cur+1);if(e.key==='ArrowLeft')show(cur-1)})});
+if(!fx)return;
+safe(function(){var h1=d.querySelector('main h1');if(!h1)return;var was=h1.innerHTML,n=0;
+Array.prototype.slice.call(h1.childNodes).forEach(function(c){if(c.nodeType===3){var f=d.createDocumentFragment();c.nodeValue.split(/(\s+)/).forEach(function(w){if(!w)return;
+if(/^\s+$/.test(w)){f.appendChild(d.createTextNode(' '));return}var s=d.createElement('span');s.className=w.length>13?'fx-wi':'fx-w';s.style.setProperty('--i',n++);s.textContent=w;f.appendChild(s)});
+h1.replaceChild(f,c)}else if(c.nodeType===1){var s=d.createElement('span');s.className='fx-wi';s.style.setProperty('--i',n++);h1.replaceChild(s,c);s.appendChild(c)}});
+h1.setAttribute('aria-label',h1.textContent);
+setTimeout(function(){h1.innerHTML=was;h1.removeAttribute('aria-label')},(h.classList.contains('fx-intro')?1300:120)+n*B.m[0]+B.m[1]+350)});
+h.classList.add('fx-go');
+safe(function(){var groups=[];all('.reveal').forEach(function(el){var p=el.parentNode,g=null;for(var i=0;i<groups.length;i++)if(groups[i][0]===p)g=groups[i];if(!g){g=[p,[]];groups.push(g)}g[1].push(el)});
+groups.forEach(function(g){var deep=g[1].length>2;if(deep&&g[0].style)g[0].style.perspective='1000px';g[1].forEach(function(el,k){
+if(deep&&!el.classList.contains('in')){el.classList.add('fx-r');el.style.transition=getComputedStyle(el).transition+',rotate .8s cubic-bezier(.2,.7,.1,1),scale .8s cubic-bezier(.2,.7,.1,1)'}
+if(k)el.style.transitionDelay=Math.min(k,6)*90+'ms';
+el.addEventListener('transitionend',function z(e){if(e.target!==el||e.propertyName!=='opacity')return;el.style.transitionDelay='';el.classList.remove('fx-r');el.removeEventListener('transitionend',z)})})});
+all('.reveal>li,.reveal ul>li,.reveal ol>li').forEach(function(li){li.classList.add('fx-kid');li.parentNode.style.perspective='1000px';li.style.setProperty('--i',Math.min(Array.prototype.indexOf.call(li.parentNode.children,li),8))})});
+safe(function(){var see='IntersectionObserver' in window?new IntersectionObserver(function(es){es.forEach(function(e){e.target.classList.toggle('fx-see',e.isIntersecting)})}):null;
+all('.card,.place,.board,.hours').forEach(function(el,k){if(getComputedStyle(el).position==='static')el.style.position='relative';var r=d.createElement('i');r.className='fx-ring';r.setAttribute('aria-hidden','true');
+r.style.animationDelay=(-k*1.3)+'s';el.appendChild(r);if(see)see.observe(el)})});
+safe(function(){var t=null;all('main h2').forEach(function(x){if(t||x.textContent.trim()!==B.s)return;t=x.nextElementSibling;if(!t||t.tagName!=='P')t=x.parentNode.nextElementSibling});
+if(!t||t.tagName!=='P'||t.children.length||t.textContent.length<50)return;var was=t.innerHTML,parts=t.textContent.split(/(\s+)/),ws=[],lit=0,tk=0;t.textContent='';
+parts.forEach(function(w){if(!w)return;if(/^\s+$/.test(w)){t.appendChild(d.createTextNode(' '));return}var s=d.createElement('span');s.className='fx-lw';s.textContent=w;t.appendChild(s);ws.push(s)});
+function on(){if(!tk)tk=requestAnimationFrame(go)}
+function go(){tk=0;var r=t.getBoundingClientRect(),p=(innerHeight*.92-r.top)/(innerHeight*.37+r.height*.5),n=Math.max(lit,Math.min(ws.length,Math.floor(p*ws.length)));
+if((window.scrollY||0)+innerHeight>=h.scrollHeight-8)n=ws.length;for(;lit<n;lit++)ws[lit].classList.add('on');
+if(lit>=ws.length){removeEventListener('scroll',on);setTimeout(function(){t.innerHTML=was},700)}}
+addEventListener('scroll',on,{passive:true});go()});
+/* a phone's tilt moves the glow. Only listening: where the phone wants a permission question first (iPhone) nothing arrives and nothing is asked */
+safe(function(){if(fine)return;var au=d.querySelector('.fx-aura'),tk=0;if(!au)return;
+addEventListener('deviceorientation',function(e){if(tk||e.gamma==null)return;tk=requestAnimationFrame(function(){tk=0;var x=Math.max(-30,Math.min(30,e.gamma)),y=Math.max(-30,Math.min(30,(e.beta||0)-45));
+au.style.setProperty('--px',(50+x*1.4).toFixed(1)+'vw');au.style.setProperty('--py',(55+y*1.2).toFixed(1)+'vh')})},{passive:true})});
+safe(function(){if(!fine)return;var au=d.querySelector('.fx-aura');
+if(au)addEventListener('pointermove',function(e){au.style.setProperty('--px',e.clientX+'px');au.style.setProperty('--py',e.clientY+'px')},{passive:true});
+all('.card,.place,.photo,.arch,.pola,main figure').forEach(function(el){el.style.transition=getComputedStyle(el).transition+',rotate .35s ease-out';
+if(el.parentNode&&el.parentNode.style)el.parentNode.style.perspective='1100px';var sp=null;
+if(el.classList.contains('card')||el.classList.contains('place')){sp=d.createElement('i');sp.className='fx-spot';sp.setAttribute('aria-hidden','true');el.appendChild(sp)}
+el.addEventListener('pointermove',function(e){var r=el.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5,m=Math.sqrt(x*x+y*y);
+el.style.rotate=m>.01?(-y).toFixed(3)+' '+x.toFixed(3)+' 0 '+(m*11).toFixed(2)+'deg':'';if(sp){sp.style.setProperty('--mx',((x+.5)*100).toFixed(1)+'%');sp.style.setProperty('--my',((y+.5)*100).toFixed(1)+'%')}});
+el.addEventListener('pointerleave',function(){el.style.rotate=''})});
+all('.btn.solid,.pill').forEach(function(b){b.style.transition=getComputedStyle(b).transition+',translate .3s cubic-bezier(.2,.7,.1,1)';
+b.addEventListener('pointermove',function(e){var r=b.getBoundingClientRect();b.style.translate=((e.clientX-r.left-r.width/2)*.22).toFixed(1)+'px '+((e.clientY-r.top-r.height/2)*.3).toFixed(1)+'px'});
+b.addEventListener('pointerleave',function(){b.style.translate=''})})});
+safe(function(){if(!('IntersectionObserver' in window))return;var io=new IntersectionObserver(function(es){es.forEach(function(e){if(!e.isIntersecting)return;var t=e.target;io.unobserve(t);
+all('.fx-img',t).forEach(function(i,k){setTimeout(function(){i.classList.add('in')},k*170);setTimeout(function(){i.classList.remove('fx-img','in')},1400+k*170)})})},{threshold:.12});
+all('main img[loading=lazy]').forEach(function(i){var b=i.parentNode;if(!b||b.getBoundingClientRect().height<24)return;i.classList.add('fx-img');io.observe(b)})});
+safe(function(){var bar=d.createElement('div');bar.className='fx-bar';bar.setAttribute('aria-hidden','true');d.body.appendChild(bar);
+var hero=d.querySelector('.hero-img'),words=d.querySelector('section.hero .wrap'),band=d.querySelector('.band img'),tick=0;
+function run(){tick=0;var y=window.scrollY||0,max=h.scrollHeight-innerHeight;bar.style.transform='scaleX('+(max>0?Math.min(1,y/max):0).toFixed(4)+')';
+if(hero&&y<innerHeight*1.3){hero.style.translate='0 '+(y*.2).toFixed(1)+'px';if(words){words.style.translate='0 '+(y*.12).toFixed(1)+'px';words.style.opacity=Math.max(0,1-y/(innerHeight*.75)).toFixed(3)}}
+if(band){var r=band.parentNode.getBoundingClientRect();if(r.bottom>0&&r.top<innerHeight)band.style.translate='0 '+(((r.top+r.height/2)-innerHeight/2)*-.1).toFixed(1)+'px'}}
+addEventListener('scroll',function(){if(!tick)tick=requestAnimationFrame(run)},{passive:true});run()});
+})();
+</script></body></html>
+<!-- echo:35020a01b2b0 -->
